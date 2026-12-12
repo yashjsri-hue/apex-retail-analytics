@@ -1,0 +1,32 @@
+Product_ID,Product_Name,Category,Unit_Cost_INR,List_Price_INR,Invalid_Unit_Cost,Invalid_List_Price
+P001,Wireless Earbuds,Electronics,3165.0,4038.33,False,False
+P002,Smart Watch,Electronics,5900.0,11332.75,False,False
+P003,Bluetooth Speaker,Electronics,7240.0,13802.69,False,False
+P004,Power Bank,Electronics,2457.0,3785.86,False,False
+P005,Webcam,Electronics,8815.0,14040.11,False,False
+P006,Keyboard,Electronics,6735.0,10375.31,False,False
+P007,Mixer Grinder,Home,2537.0,3956.92,False,False
+P008,Air Purifier,Electronics,1131.0,1872.26,False,False
+P009,Storage Rack,Home,1693.0,2423.8,False,False
+P010,Desk Lamp,Home,4347.0,6602.52,False,False
+P011,Water Bottle,Home,460.0,620.01,False,False
+P012,Cookware Set,Home,630.0,917.28,False,False
+P013,Running Shoes,Fashion,6231.0,12632.77,False,False
+P014,Backpack,Fashion,612.0,1234.51,False,False
+P015,T-Shirt,Fashion,3850.0,5457.18,False,False
+P016,Denim Jeans,Fashion,2572.0,4171.34,False,False
+P017,Wallet,Fashion,3480.0,7136.96,False,False
+P018,Jacket,Fashion,6081.0,13060.09,False,False
+P019,Face Wash,Beauty,8130.0,11245.58,False,False
+P020,Moisturizer,Beauty,4400.0,7507.56,False,False
+P021,Hair Dryer,Beauty,5111.0,10476.32,False,False
+P022,Sunscreen,Beauty,1830.0,2978.8,False,False
+P023,Perfume,Beauty,4314.0,7438.03,False,False
+P024,Shampoo,Beauty,3926.0,7790.91,False,False
+P025,Yoga Mat,Sports,7298.0,15604.73,False,False
+P026,Dumbbell Set,Sports,-250.0,2786.46,True,False
+P027,Cricket Kit,Sports,8490.0,16343.92,False,False
+P028,Cycling Helmet,Sports,1596.0,2043.56,False,False
+P029,Fitness Band,Sports,5449.0,11607.49,False,False
+P030,Skipping Rope,Sports,4900.0,8419.75,False,False
+,,,,0.0,False,True

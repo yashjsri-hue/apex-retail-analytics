@@ -1,0 +1,421 @@
+Customer_ID,Customer_Name,City,State,Signup_Date,Customer_Segment,Acquisition_Channel
+C0001,Customer_0001,Ahmedabad,Gujarat,2025-06-13,Regular,Referral
+C0002,Customer_0002,Pune,Maharashtra,2023-06-07,Regular,Referral
+C0003,Customer_0003,Mysuru,Karnataka,2025-04-13,Regular,Referral
+C0004,Customer_0004,Chennai,Tamil Nadu,2023-09-16,New,Referral
+C0005,Customer_0005,Ahmedabad,Gujarat,2023-10-30,At Risk,Social Media
+C0006,Customer_0006,Kochi,Kerala,2025-02-19,Regular,Organic
+C0007,Customer_0007,Pune,Maharashtra,2024-03-27,At Risk,Paid Search
+C0008,Customer_0008,Delhi,Delhi,2025-02-09,Regular,Organic
+C0009,Customer_0009,Indore,Madhya Pradesh,2025-02-04,Regular,Paid Search
+C0010,Customer_0010,Delhi,Delhi,2023-06-23,Regular,Referral
+C0011,Customer_0011,Jaipur,Rajasthan,2025-10-25,New,Referral
+C0012,Customer_0012,Ahmedabad,Gujarat,2023-05-06,Regular,Paid Search
+C0013,Customer_0013,Mysuru,Karnataka,2023-08-19,Regular,Organic
+C0014,Customer_0014,Mysuru,Karnataka,2025-05-24,New,Social Media
+C0015,Customer_0015,Bengaluru,Karnataka,2023-01-30,Regular,Paid Search
+C0016,Customer_0016,Mumbai,Maharashtra,2025-02-21,Regular,Referral
+C0017,Customer_0017,Kochi,Kerala,2023-11-01,Premium,Social Media
+C0018,Customer_0018,,,2025-01-16,New,Email
+C0019,Customer_0019,Kochi,Kerala,2025-08-31,Regular,Organic
+C0020,Customer_0020,Jaipur,Rajasthan,2023-05-05,New,Organic
+C0021,Customer_0021,Pune,Maharashtra,2024-11-18,Regular,Email
+C0022,Customer_0022,Bengaluru,Karnataka,2023-12-21,New,Paid Search
+C0023,Customer_0023,Pune,Maharashtra,2024-03-10,Premium,Organic
+C0024,Customer_0024,Chennai,Tamil Nadu,2025-02-21,Premium,Social Media
+C0025,Customer_0025,Mysuru,Karnataka,2023-03-22,Regular,Paid Search
+C0026,Customer_0026,Hyderabad,Telangana,2024-10-17,Regular,Organic
+C0027,Customer_0027,Hyderabad,Telangana,2025-07-04,Regular,Referral
+C0028,Customer_0028,Nagpur,Maharashtra,2025-10-24,New,Organic
+C0029,Customer_0029,Mysuru,Karnataka,2023-08-21,Regular,Paid Search
+C0030,Customer_0030,Jaipur,Rajasthan,2025-02-23,Regular,Email
+C0031,Customer_0031,Mysuru,Karnataka,2025-02-11,Regular,Organic
+C0032,Customer_0032,Hyderabad,Telangana,2023-03-17,New,Organic
+C0033,Customer_0033,Ahmedabad,Gujarat,2023-02-27,New,Social Media
+C0034,Customer_0034,Nagpur,Maharashtra,2025-08-10,Premium,Organic
+C0035,Customer_0035,Hyderabad,Telangana,2025-03-01,Premium,Paid Search
+C0036,Customer_0036,Nagpur,Maharashtra,2023-08-02,Regular,Referral
+C0037,Customer_0037,Bengaluru,Karnataka,2023-10-10,At Risk,Social Media
+C0038,Customer_0038,Pune,Maharashtra,2024-12-15,At Risk,Paid Search
+C0039,Customer_0039,Nagpur,Maharashtra,2024-03-16,At Risk,Paid Search
+C0040,Customer_0040,Pune,Maharashtra,2024-12-14,Regular,Paid Search
+C0041,Customer_0041,Pune,Maharashtra,2023-06-27,Premium,Email
+C0042,Customer_0042,Mumbai,Maharashtra,2024-09-14,Premium,Email
+C0043,Customer_0043,Pune,Maharashtra,2024-07-16,Regular,Social Media
+C0044,Customer_0044,Hyderabad,Telangana,2023-05-01,At Risk,Email
+C0045,Customer_0045,Jaipur,Rajasthan,2025-11-01,Regular,Organic
+C0046,Customer_0046,Mumbai,Maharashtra,2025-09-12,New,Paid Search
+C0047,Customer_0047,Chennai,Tamil Nadu,2023-07-11,Regular,Paid Search
+C0048,Customer_0048,Jaipur,Rajasthan,2023-10-12,Premium,Organic
+C0049,Customer_0049,Mumbai,Maharashtra,2024-11-12,Regular,Organic
+C0050,Customer_0050,Ahmedabad,Gujarat,2024-10-25,Regular,Paid Search
+C0051,Customer_0051,Hyderabad,Telangana,2023-07-02,At Risk,Organic
+C0052,Customer_0052,Mumbai,Maharashtra,2023-12-03,At Risk,Social Media
+C0053,Customer_0053,Delhi,Delhi,2023-12-12,Regular,Organic
+C0054,Customer_0054,Mumbai,Maharashtra,2025-01-09,Regular,Organic
+C0055,Customer_0055,Mumbai,Maharashtra,2023-09-06,Regular,Paid Search
+C0056,Customer_0056,Kochi,Kerala,2024-07-26,New,Referral
+C0057,Customer_0057,Delhi,Delhi,2023-08-24,New,Social Media
+C0058,Customer_0058,Indore,Madhya Pradesh,2023-04-18,Regular,Organic
+C0059,Customer_0059,Bengaluru,Karnataka,2023-12-16,New,Referral
+C0060,Customer_0060,Kochi,Kerala,2025-07-25,At Risk,Paid Search
+C0061,Customer_0061,Jaipur,Rajasthan,2023-04-05,Regular,Paid Search
+C0062,Customer_0062,Pune,Maharashtra,2023-10-21,Regular,Organic
+C0063,Customer_0063,Indore,Madhya Pradesh,2025-06-04,Premium,Organic
+C0064,Customer_0064,Kochi,Kerala,2025-08-13,Regular,Social Media
+C0065,Customer_0065,Kochi,Kerala,2025-07-03,Regular,Referral
+C0066,Customer_0066,Indore,Madhya Pradesh,2023-05-06,Regular,Referral
+C0067,Customer_0067,Ahmedabad,Gujarat,2025-02-07,New,Social Media
+C0068,Customer_0068,Indore,Madhya Pradesh,2024-03-01,Regular,Paid Search
+C0069,Customer_0069,Kochi,Kerala,2025-04-05,Premium,Email
+C0070,Customer_0070,Bengaluru,Karnataka,2025-10-11,New,Organic
+C0071,Customer_0071,Indore,Madhya Pradesh,2024-07-04,At Risk,Social Media
+C0072,Customer_0072,Jaipur,Rajasthan,2023-04-02,Premium,Paid Search
+C0073,Customer_0073,Kochi,Kerala,2023-03-03,New,Email
+C0074,Customer_0074,Hyderabad,Telangana,2025-01-14,Regular,Paid Search
+C0075,Customer_0075,Kochi,Kerala,2023-02-23,Regular,Referral
+C0076,Customer_0076,Kochi,Kerala,2024-09-03,At Risk,Email
+C0077,Customer_0077,Hyderabad,Telangana,2023-05-29,Regular,Social Media
+C0078,Customer_0078,Hyderabad,Telangana,2025-08-08,Regular,Paid Search
+C0079,Customer_0079,Mumbai,Maharashtra,2024-08-01,New,Social Media
+C0080,Customer_0080,Hyderabad,Telangana,2023-09-03,Regular,Referral
+C0081,Customer_0081,Pune,Maharashtra,2025-06-30,New,Organic
+C0082,Customer_0082,Pune,Maharashtra,2024-07-30,New,Organic
+C0083,Customer_0083,Delhi,Delhi,2024-02-20,At Risk,Organic
+C0084,Customer_0084,Ahmedabad,Gujarat,2025-03-18,Premium,Social Media
+C0085,Customer_0085,Kochi,Kerala,2024-05-23,New,Email
+C0086,Customer_0086,Mysuru,Karnataka,2024-02-18,At Risk,Referral
+C0087,Customer_0087,Mumbai,Maharashtra,2025-05-20,Regular,Referral
+C0088,Customer_0088,Chennai,Tamil Nadu,2024-02-28,Regular,Paid Search
+C0089,Customer_0089,Kochi,Kerala,2024-12-05,Premium,Organic
+C0090,Customer_0090,,Telangana,2025-01-08,At Risk,Paid Search
+C0091,Customer_0091,Mumbai,Maharashtra,2023-03-15,At Risk,Paid Search
+C0092,Customer_0092,Ahmedabad,Gujarat,2023-04-13,Regular,Paid Search
+C0093,Customer_0093,Pune,Maharashtra,2023-12-18,Premium,Organic
+C0094,Customer_0094,Jaipur,Rajasthan,2023-12-14,New,Referral
+C0095,Customer_0095,Hyderabad,Telangana,2023-03-15,Premium,Paid Search
+C0096,Customer_0096,Mysuru,Karnataka,2024-03-10,Regular,Social Media
+C0097,Customer_0097,Kochi,Kerala,2023-01-17,New,Email
+C0098,Customer_0098,Mysuru,Karnataka,2025-08-01,At Risk,Referral
+C0099,Customer_0099,Hyderabad,Telangana,2024-06-24,Premium,Social Media
+C0100,Customer_0100,Mysuru,Karnataka,2024-07-27,Premium,Referral
+C0101,Customer_0101,Nagpur,Maharashtra,2024-09-16,Regular,Social Media
+C0102,Customer_0102,Indore,Madhya Pradesh,2024-03-01,Regular,Email
+C0103,Customer_0103,Hyderabad,Telangana,2023-09-16,At Risk,Referral
+C0104,Customer_0104,Kochi,Kerala,2023-01-03,At Risk,Social Media
+C0105,Customer_0105,Pune,Maharashtra,2025-01-15,New,Organic
+C0106,Customer_0106,Kochi,Kerala,2024-01-20,Regular,Email
+C0107,Customer_0107,Mumbai,Maharashtra,2024-09-04,Regular,Social Media
+C0108,Customer_0108,Delhi,Delhi,2023-12-26,Regular,Social Media
+C0109,Customer_0109,Nagpur,Maharashtra,2024-01-15,Regular,Social Media
+C0110,Customer_0110,Chennai,Tamil Nadu,2023-03-08,Regular,Organic
+C0111,Customer_0111,Jaipur,Rajasthan,2024-08-08,Regular,Organic
+C0112,Customer_0112,Nagpur,Maharashtra,2025-04-16,Premium,Paid Search
+C0113,Customer_0113,Mysuru,Karnataka,2025-09-02,New,Organic
+C0114,Customer_0114,Jaipur,Rajasthan,2024-12-17,New,Organic
+C0115,Customer_0115,Chennai,Tamil Nadu,2025-09-06,Premium,Social Media
+C0116,Customer_0116,Delhi,Delhi,2024-05-24,New,Social Media
+C0117,Customer_0117,Mysuru,Karnataka,2025-07-13,At Risk,Paid Search
+C0118,Customer_0118,Indore,Madhya Pradesh,2025-10-03,At Risk,Paid Search
+C0119,Customer_0119,Hyderabad,Telangana,2025-01-25,Regular,Paid Search
+C0120,Customer_0120,Mysuru,Karnataka,2024-11-20,Regular,Social Media
+C0121,Customer_0121,Nagpur,Maharashtra,2025-04-07,Regular,Paid Search
+C0122,Customer_0122,Mumbai,Maharashtra,2025-01-30,New,Organic
+C0123,Customer_0123,Indore,Madhya Pradesh,2025-01-23,Regular,Social Media
+C0124,Customer_0124,Hyderabad,Telangana,2023-01-21,Premium,Social Media
+C0125,Customer_0125,Kochi,Kerala,2024-08-10,At Risk,Social Media
+C0126,Customer_0126,Indore,Madhya Pradesh,2023-07-12,Regular,Paid Search
+C0127,Customer_0127,Ahmedabad,Gujarat,2023-03-13,Regular,Email
+C0128,Customer_0128,Mysuru,Karnataka,2023-02-22,At Risk,Organic
+C0129,Customer_0129,Jaipur,Rajasthan,2025-11-07,Premium,Organic
+C0130,Customer_0130,Indore,Madhya Pradesh,2024-10-28,Regular,Referral
+C0131,Customer_0131,Delhi,Delhi,2024-03-18,New,Organic
+C0132,Customer_0132,Indore,Madhya Pradesh,2023-10-16,Premium,Email
+C0133,Customer_0133,Bengaluru,Karnataka,2023-03-06,Regular,Organic
+C0134,Customer_0134,Delhi,Delhi,2025-06-13,Regular,Email
+C0135,Customer_0135,Kochi,Kerala,2023-01-23,Premium,Referral
+C0136,Customer_0136,Indore,Madhya Pradesh,2023-01-24,Regular,Email
+C0137,Customer_0137,Mysuru,Karnataka,2023-03-12,Premium,Organic
+C0138,Customer_0138,Jaipur,Rajasthan,2025-05-17,Premium,Referral
+C0139,Customer_0139,Bengaluru,Karnataka,2023-12-22,New,Email
+C0140,Customer_0140,Mumbai,Maharashtra,2024-10-25,Regular,Paid Search
+C0141,Customer_0141,Indore,Madhya Pradesh,2024-07-07,Regular,Social Media
+C0142,Customer_0142,Bengaluru,Karnataka,2025-08-30,Regular,Social Media
+C0143,Customer_0143,Pune,Maharashtra,2023-06-05,New,Organic
+C0144,Customer_0144,Jaipur,Rajasthan,2024-11-23,Regular,Referral
+C0145,Customer_0145,Hyderabad,Telangana,2025-06-14,Regular,Social Media
+C0146,Customer_0146,Bengaluru,Karnataka,2025-07-11,Regular,Social Media
+C0147,Customer_0147,Mumbai,Maharashtra,2024-12-29,New,Organic
+C0148,Customer_0148,Jaipur,Rajasthan,2024-05-15,New,Paid Search
+C0149,Customer_0149,Jaipur,Rajasthan,2025-03-29,Regular,Organic
+C0150,Customer_0150,Kochi,Kerala,2024-06-16,At Risk,Organic
+C0151,Customer_0151,Hyderabad,Telangana,2024-12-14,Regular,Email
+C0152,Customer_0152,Jaipur,Rajasthan,2024-11-08,Regular,Email
+C0153,Customer_0153,Nagpur,Maharashtra,2025-11-13,Regular,Organic
+C0154,Customer_0154,Pune,Maharashtra,2023-12-05,At Risk,Social Media
+C0155,Customer_0155,Delhi,Delhi,2023-05-06,Regular,Social Media
+C0156,Customer_0156,Hyderabad,Telangana,2024-08-03,Premium,Referral
+C0157,Customer_0157,Indore,Madhya Pradesh,2025-06-25,New,Organic
+C0158,Customer_0158,Bengaluru,Karnataka,2024-04-23,New,Organic
+C0159,Customer_0159,Delhi,Delhi,2024-07-07,New,Paid Search
+C0160,Customer_0160,Mysuru,Karnataka,2024-06-08,Regular,Paid Search
+C0161,Customer_0161,Kochi,Kerala,2025-09-13,Premium,Social Media
+C0162,Customer_0162,Hyderabad,Telangana,2023-07-03,Regular,Organic
+C0163,Customer_0163,Mumbai,Maharashtra,2024-04-19,Regular,Paid Search
+C0164,Customer_0164,Chennai,Tamil Nadu,2025-04-20,Premium,Email
+C0165,Customer_0165,Mysuru,Karnataka,2023-03-10,Regular,Paid Search
+C0166,Customer_0166,Mysuru,Karnataka,2025-01-26,Regular,Referral
+C0167,Customer_0167,Bengaluru,Karnataka,2023-12-04,New,Organic
+C0168,Customer_0168,Nagpur,Maharashtra,2025-06-09,New,Organic
+C0169,Customer_0169,Jaipur,Rajasthan,2023-08-13,Premium,Paid Search
+C0170,Customer_0170,Ahmedabad,Gujarat,2025-02-05,Regular,Email
+C0171,Customer_0171,Chennai,Tamil Nadu,2024-01-07,Premium,Paid Search
+C0172,Customer_0172,Indore,Madhya Pradesh,2024-06-08,Premium,Social Media
+C0173,Customer_0173,Hyderabad,Telangana,2024-05-05,Regular,Social Media
+C0174,Customer_0174,Ahmedabad,Gujarat,2023-07-04,Regular,Organic
+C0175,Customer_0175,Ahmedabad,Gujarat,2025-03-02,At Risk,Referral
+C0176,Customer_0176,Ahmedabad,Gujarat,2023-12-15,Regular,Organic
+C0177,Customer_0177,Chennai,Tamil Nadu,2024-08-05,New,Social Media
+C0178,Customer_0178,Jaipur,Rajasthan,2025-07-24,Premium,Referral
+C0179,Customer_0179,Delhi,Delhi,2023-12-10,New,Social Media
+C0180,Customer_0180,Indore,Madhya Pradesh,2025-07-03,New,Paid Search
+C0181,Customer_0181,Chennai,Tamil Nadu,2024-11-03,Regular,Paid Search
+C0182,Customer_0182,Hyderabad,Telangana,2025-02-15,At Risk,Organic
+C0183,Customer_0183,Mysuru,Karnataka,2025-10-03,Regular,Referral
+C0184,Customer_0184,Indore,Madhya Pradesh,2024-09-11,New,Paid Search
+C0185,Customer_0185,Jaipur,Rajasthan,2024-04-09,At Risk,Email
+C0186,Customer_0186,Chennai,Tamil Nadu,2023-07-02,Premium,Social Media
+C0187,Customer_0187,Kochi,Kerala,2024-02-11,Regular,Paid Search
+C0188,Customer_0188,Hyderabad,Telangana,2023-10-29,At Risk,Paid Search
+C0189,Customer_0189,Chennai,Tamil Nadu,2025-06-08,Regular,Referral
+C0190,Customer_0190,Mysuru,Karnataka,2024-01-13,Premium,Email
+C0191,Customer_0191,Bengaluru,Karnataka,2024-12-07,Regular,Paid Search
+C0192,Customer_0192,Ahmedabad,Gujarat,2025-03-05,At Risk,Email
+C0193,Customer_0193,Indore,Madhya Pradesh,2023-09-15,At Risk,Social Media
+C0194,Customer_0194,Pune,Maharashtra,2023-09-03,New,Organic
+C0195,Customer_0195,Ahmedabad,Gujarat,2025-06-03,New,Paid Search
+C0196,Customer_0196,Hyderabad,Telangana,2025-07-25,Regular,Paid Search
+C0197,Customer_0197,Pune,Maharashtra,2024-03-27,New,Organic
+C0198,Customer_0198,Pune,Maharashtra,2025-04-27,At Risk,Email
+C0199,Customer_0199,Kochi,Kerala,2023-05-18,Regular,Organic
+C0200,Customer_0200,Mysuru,Karnataka,2024-06-16,Regular,Referral
+C0201,Customer_0201,Ahmedabad,Gujarat,2025-03-17,Premium,Social Media
+C0202,Customer_0202,Indore,Madhya Pradesh,2024-06-30,New,Referral
+C0203,Customer_0203,Kochi,Kerala,2024-06-17,Premium,Paid Search
+C0204,Customer_0204,Kochi,Kerala,2023-11-18,At Risk,Social Media
+C0205,Customer_0205,Mysuru,Karnataka,2024-11-29,Premium,Paid Search
+C0206,Customer_0206,Mumbai,Maharashtra,2025-03-14,Regular,Referral
+C0207,Customer_0207,Chennai,Tamil Nadu,2023-01-28,New,Organic
+C0208,Customer_0208,Chennai,Tamil Nadu,2024-05-11,Regular,Paid Search
+C0209,Customer_0209,Kochi,Kerala,2024-12-07,New,Referral
+C0210,Customer_0210,Indore,Madhya Pradesh,2024-01-29,Premium,Paid Search
+C0211,Customer_0211,Indore,Madhya Pradesh,2025-08-22,New,Organic
+C0212,Customer_0212,Kochi,Kerala,2025-03-09,,Referral
+C0213,Customer_0213,Chennai,Tamil Nadu,2024-06-14,Regular,Paid Search
+C0214,Customer_0214,Nagpur,Maharashtra,2024-10-28,Regular,Referral
+C0215,Customer_0215,Hyderabad,Telangana,2024-08-28,Premium,Social Media
+C0216,Customer_0216,Bengaluru,Karnataka,2025-08-08,Regular,Social Media
+C0217,Customer_0217,Ahmedabad,Gujarat,2023-01-01,Premium,Organic
+C0218,Customer_0218,Delhi,Delhi,2023-05-11,Premium,Referral
+C0219,Customer_0219,Bengaluru,Karnataka,2024-09-07,New,Organic
+C0220,Customer_0220,Kochi,Kerala,2023-08-20,Regular,Social Media
+C0221,Customer_0221,Nagpur,Maharashtra,2025-11-10,New,Organic
+C0222,Customer_0222,Nagpur,Maharashtra,2023-01-25,Regular,Paid Search
+C0223,Customer_0223,Pune,Maharashtra,2025-05-05,Regular,Email
+C0224,Customer_0224,Kochi,Kerala,2024-05-25,At Risk,Referral
+C0225,Customer_0225,Chennai,Tamil Nadu,2025-06-19,Premium,Organic
+C0226,Customer_0226,Indore,Madhya Pradesh,2025-09-16,Regular,Social Media
+C0227,Customer_0227,Chennai,Tamil Nadu,2024-05-21,Premium,Social Media
+C0228,Customer_0228,Mysuru,Karnataka,2025-09-29,At Risk,Organic
+C0229,Customer_0229,Nagpur,Maharashtra,2024-12-24,Premium,Social Media
+C0230,Customer_0230,Pune,Maharashtra,2024-07-15,Premium,Social Media
+C0231,Customer_0231,Mysuru,Karnataka,2024-10-05,Premium,Paid Search
+C0232,Customer_0232,Jaipur,Rajasthan,2025-10-27,Premium,Social Media
+C0233,Customer_0233,Jaipur,Rajasthan,2024-02-13,New,Organic
+C0234,Customer_0234,Mysuru,Karnataka,2025-03-25,Regular,Referral
+C0235,Customer_0235,Mysuru,Karnataka,2025-10-29,Premium,Organic
+C0236,Customer_0236,Ahmedabad,Gujarat,2025-02-08,New,Paid Search
+C0237,Customer_0237,Chennai,Tamil Nadu,2023-07-06,Regular,Email
+C0238,Customer_0238,Hyderabad,Telangana,2025-11-13,At Risk,Social Media
+C0239,Customer_0239,Kochi,Kerala,2025-09-29,New,Social Media
+C0240,Customer_0240,Chennai,Tamil Nadu,2023-01-01,Premium,Paid Search
+C0241,Customer_0241,Mumbai,Maharashtra,2024-08-13,Regular,Referral
+C0242,Customer_0242,Mysuru,Karnataka,2024-12-12,At Risk,Paid Search
+C0243,Customer_0243,Ahmedabad,Gujarat,2025-05-10,Regular,Email
+C0244,Customer_0244,Kochi,Kerala,2023-12-28,Regular,Paid Search
+C0245,Customer_0245,Kochi,Kerala,2025-08-01,Premium,Social Media
+C0246,Customer_0246,Delhi,Delhi,2024-05-06,Regular,Referral
+C0247,Customer_0247,Chennai,Tamil Nadu,2023-08-03,New,Social Media
+C0248,Customer_0248,Mysuru,Karnataka,2023-07-23,Regular,Organic
+C0249,Customer_0249,Nagpur,Maharashtra,2024-12-21,At Risk,Social Media
+C0250,Customer_0250,Hyderabad,Telangana,2025-02-11,New,Paid Search
+C0251,Customer_0251,Mumbai,Maharashtra,2024-09-06,Premium,Social Media
+C0252,Customer_0252,Ahmedabad,Gujarat,2025-03-05,Regular,Paid Search
+C0253,Customer_0253,Pune,Maharashtra,2024-12-06,New,Social Media
+C0254,Customer_0254,Hyderabad,Telangana,2025-04-22,Regular,Email
+C0255,Customer_0255,Pune,Maharashtra,2025-04-29,Premium,Social Media
+C0256,Customer_0256,Mumbai,Maharashtra,2024-05-30,At Risk,Organic
+C0257,Customer_0257,Jaipur,Rajasthan,2025-04-23,Regular,Paid Search
+C0258,Customer_0258,Kochi,Kerala,2025-07-27,Regular,Social Media
+C0259,Customer_0259,Bengaluru,Karnataka,2024-01-16,Premium,Paid Search
+C0260,Customer_0260,Indore,Madhya Pradesh,2024-07-26,Regular,Social Media
+C0261,Customer_0261,Indore,Madhya Pradesh,2025-01-17,Premium,Social Media
+C0262,Customer_0262,Nagpur,Maharashtra,2025-08-17,Regular,Email
+C0263,Customer_0263,Ahmedabad,Gujarat,2023-03-28,Regular,Social Media
+C0264,Customer_0264,Chennai,Tamil Nadu,2024-02-21,Premium,Paid Search
+C0265,Customer_0265,Bengaluru,Karnataka,2024-03-18,Regular,Paid Search
+C0266,Customer_0266,Chennai,Tamil Nadu,2023-05-14,Regular,Referral
+C0267,Customer_0267,Hyderabad,Telangana,2025-03-08,Premium,Organic
+C0268,Customer_0268,Jaipur,Rajasthan,2025-06-03,New,Referral
+C0269,Customer_0269,Nagpur,Maharashtra,2023-03-08,Regular,Social Media
+C0270,Customer_0270,Bengaluru,Karnataka,2025-10-07,Regular,Organic
+C0271,Customer_0271,Jaipur,Rajasthan,2024-05-05,At Risk,Paid Search
+C0272,Customer_0272,Nagpur,Maharashtra,2023-07-15,At Risk,Organic
+C0273,Customer_0273,Mysuru,Karnataka,2023-12-23,Regular,Paid Search
+C0274,Customer_0274,Hyderabad,Telangana,2024-03-27,Premium,Social Media
+C0275,Customer_0275,Mysuru,Karnataka,2023-06-04,New,Referral
+C0276,Customer_0276,Bengaluru,Karnataka,2024-02-05,Regular,Email
+C0277,Customer_0277,Indore,Madhya Pradesh,2024-07-10,New,Organic
+C0278,Customer_0278,Mumbai,Maharashtra,2023-01-17,Regular,Organic
+C0279,Customer_0279,Nagpur,Maharashtra,2024-12-24,Regular,Email
+C0280,Customer_0280,Mumbai,Maharashtra,2024-08-26,Premium,Email
+C0281,Customer_0281,Mumbai,Maharashtra,2023-02-18,At Risk,Email
+C0282,Customer_0282,Jaipur,Rajasthan,2023-07-19,New,Social Media
+C0283,Customer_0283,Bengaluru,Karnataka,2025-07-15,Premium,Organic
+C0284,Customer_0284,Jaipur,Rajasthan,2024-02-19,At Risk,Organic
+C0285,Customer_0285,Hyderabad,Telangana,2024-11-11,New,Organic
+C0286,Customer_0286,Mumbai,Maharashtra,2024-01-29,At Risk,Organic
+C0287,Customer_0287,Kochi,Kerala,2025-04-26,Regular,Referral
+C0288,Customer_0288,Nagpur,Maharashtra,2025-01-11,New,Paid Search
+C0289,Customer_0289,Chennai,Tamil Nadu,2024-05-12,Regular,Referral
+C0290,Customer_0290,Mumbai,Maharashtra,2024-09-07,Regular,Paid Search
+C0291,Customer_0291,Indore,Madhya Pradesh,2024-11-13,Regular,Organic
+C0292,Customer_0292,Chennai,Tamil Nadu,2025-06-01,New,Social Media
+C0293,Customer_0293,Delhi,Delhi,2024-11-15,Premium,Organic
+C0294,Customer_0294,Indore,Madhya Pradesh,2023-06-10,Regular,Paid Search
+C0295,Customer_0295,Indore,Madhya Pradesh,2025-03-06,Regular,Social Media
+C0296,Customer_0296,Mysuru,Karnataka,2024-03-26,At Risk,Social Media
+C0297,Customer_0297,Indore,Madhya Pradesh,2024-03-23,Premium,Referral
+C0298,Customer_0298,Chennai,Tamil Nadu,2025-07-03,At Risk,Paid Search
+C0299,Customer_0299,Mumbai,Maharashtra,2024-05-24,At Risk,Organic
+C0300,Customer_0300,Ahmedabad,Gujarat,2024-12-07,Regular,Email
+C0301,Customer_0301,Indore,Madhya Pradesh,2024-02-09,At Risk,Paid Search
+C0302,Customer_0302,Mumbai,Maharashtra,2025-06-23,Regular,Organic
+C0303,Customer_0303,Kochi,Kerala,2023-12-16,At Risk,Social Media
+C0304,Customer_0304,Mysuru,Karnataka,2024-04-05,Regular,Social Media
+C0305,Customer_0305,Jaipur,Rajasthan,2024-08-03,At Risk,Email
+C0306,Customer_0306,Nagpur,Maharashtra,2023-07-01,Regular,Referral
+C0307,Customer_0307,Nagpur,Maharashtra,2024-07-07,Regular,Email
+C0308,Customer_0308,Pune,Maharashtra,2025-09-10,At Risk,Organic
+C0309,Customer_0309,Mumbai,Maharashtra,2024-06-18,Regular,Paid Search
+C0310,Customer_0310,Nagpur,Maharashtra,2023-01-11,Regular,Paid Search
+C0311,Customer_0311,Nagpur,Maharashtra,2024-12-09,New,Email
+C0312,Customer_0312,Mumbai,Maharashtra,2023-03-17,Regular,Paid Search
+C0313,Customer_0313,Mumbai,Maharashtra,2023-10-03,New,Social Media
+C0314,Customer_0314,Jaipur,Rajasthan,2025-04-23,Regular,Organic
+C0315,Customer_0315,Chennai,Tamil Nadu,2025-07-08,Premium,Referral
+C0316,Customer_0316,Bengaluru,Karnataka,2025-05-30,Regular,Paid Search
+C0317,Customer_0317,Mysuru,Karnataka,2025-05-21,At Risk,Social Media
+C0318,Customer_0318,Bengaluru,Karnataka,2023-08-28,New,Organic
+C0319,Customer_0319,Hyderabad,Telangana,2024-08-31,Regular,Social Media
+C0320,Customer_0320,Delhi,Delhi,2023-05-10,At Risk,Referral
+C0321,Customer_0321,Jaipur,Rajasthan,2024-04-01,Regular,Social Media
+C0322,Customer_0322,Chennai,Tamil Nadu,2023-09-06,Premium,Paid Search
+C0323,Customer_0323,Kochi,Kerala,2024-03-02,Regular,Social Media
+C0324,Customer_0324,Kochi,Kerala,2024-12-20,Premium,Social Media
+C0325,Customer_0325,Ahmedabad,Gujarat,2023-10-14,New,Organic
+C0326,Customer_0326,Delhi,Delhi,2024-04-06,Premium,Social Media
+C0327,Customer_0327,Jaipur,Rajasthan,2025-06-07,Premium,Organic
+C0328,Customer_0328,Bengaluru,Karnataka,2024-02-05,Regular,Organic
+C0329,Customer_0329,Jaipur,Rajasthan,2024-09-09,Premium,Organic
+C0330,Customer_0330,Jaipur,Rajasthan,2025-07-04,New,Referral
+C0331,Customer_0331,Chennai,Tamil Nadu,2023-01-29,At Risk,Referral
+C0332,Customer_0332,Delhi,Delhi,2025-09-01,New,Referral
+C0333,Customer_0333,Mysuru,Karnataka,2024-07-08,At Risk,Email
+C0334,Customer_0334,Hyderabad,Telangana,2025-06-29,At Risk,Referral
+C0335,Customer_0335,Kochi,Kerala,2023-04-19,At Risk,Email
+C0336,Customer_0336,Hyderabad,Telangana,2023-02-23,Regular,Organic
+C0337,Customer_0337,Mysuru,Karnataka,2024-03-20,At Risk,Organic
+C0338,Customer_0338,Ahmedabad,Gujarat,2023-11-12,New,Paid Search
+C0339,Customer_0339,Delhi,Delhi,2024-08-20,Regular,Paid Search
+C0340,Customer_0340,Hyderabad,Telangana,2025-02-01,Regular,Referral
+C0341,Customer_0341,Pune,Maharashtra,2025-04-26,Regular,Social Media
+C0342,Customer_0342,Mysuru,Karnataka,2024-03-04,At Risk,Social Media
+C0343,Customer_0343,Kochi,Kerala,2023-08-15,At Risk,Social Media
+C0344,Customer_0344,Nagpur,Maharashtra,2025-05-12,Premium,Paid Search
+C0345,Customer_0345,Kochi,Kerala,2023-11-13,New,Referral
+C0346,Customer_0346,Nagpur,Maharashtra,2024-08-19,Regular,Paid Search
+C0347,Customer_0347,Pune,Maharashtra,2025-06-21,Regular,Referral
+C0348,Customer_0348,Bengaluru,Karnataka,2024-09-07,Regular,Email
+C0349,Customer_0349,Mysuru,Karnataka,2025-07-11,Regular,Email
+C0350,Customer_0350,Bengaluru,Karnataka,2023-06-20,Regular,Organic
+C0351,Customer_0351,Bengaluru,Karnataka,2023-12-21,Premium,Referral
+C0352,Customer_0352,Chennai,Tamil Nadu,2024-01-11,Regular,Referral
+C0353,Customer_0353,Mysuru,Karnataka,2023-10-19,New,Social Media
+C0354,Customer_0354,Mumbai,Maharashtra,2024-01-24,At Risk,Referral
+C0355,Customer_0355,Kochi,Kerala,2025-06-28,Regular,Paid Search
+C0356,Customer_0356,Bengaluru,Karnataka,2025-01-09,Regular,Organic
+C0357,Customer_0357,Nagpur,Maharashtra,2025-09-23,Premium,Email
+C0358,Customer_0358,Ahmedabad,Gujarat,2024-05-23,New,Email
+C0359,Customer_0359,Jaipur,Rajasthan,2024-09-18,Premium,Organic
+C0360,Customer_0360,Ahmedabad,Gujarat,2025-06-14,New,Paid Search
+C0361,Customer_0361,Ahmedabad,Gujarat,2023-05-07,Regular,Referral
+C0362,Customer_0362,Delhi,Delhi,2023-12-03,New,Email
+C0363,Customer_0363,Ahmedabad,Gujarat,2024-02-21,Regular,Organic
+C0364,Customer_0364,Ahmedabad,Gujarat,2025-03-11,Regular,Organic
+C0365,Customer_0365,Bengaluru,Karnataka,2024-11-08,New,Organic
+C0366,Customer_0366,Mysuru,Karnataka,2025-01-01,Premium,Organic
+C0367,Customer_0367,Chennai,Tamil Nadu,2025-06-22,Regular,Organic
+C0368,Customer_0368,Nagpur,Maharashtra,2025-06-02,Regular,Organic
+C0369,Customer_0369,Ahmedabad,Gujarat,2025-06-20,Regular,Paid Search
+C0370,Customer_0370,Delhi,Delhi,2025-09-20,Regular,Social Media
+C0371,Customer_0371,Hyderabad,Telangana,2023-12-28,Premium,Social Media
+C0372,Customer_0372,Mysuru,Karnataka,2024-05-02,At Risk,Paid Search
+C0373,Customer_0373,Bengaluru,Karnataka,2025-02-05,Regular,Organic
+C0374,Customer_0374,Jaipur,Rajasthan,2024-12-12,Premium,Paid Search
+C0375,Customer_0375,Nagpur,Maharashtra,2023-12-21,Premium,Referral
+C0376,Customer_0376,Mysuru,Karnataka,2024-05-06,Regular,Organic
+C0377,Customer_0377,Chennai,Tamil Nadu,2023-11-19,Regular,Organic
+C0378,Customer_0378,Pune,Maharashtra,2023-08-12,At Risk,Social Media
+C0379,Customer_0379,Delhi,Delhi,2024-03-03,Regular,Social Media
+C0380,Customer_0380,Chennai,Tamil Nadu,2024-11-01,At Risk,Paid Search
+C0381,Customer_0381,Ahmedabad,Gujarat,2024-04-09,Regular,Paid Search
+C0382,Customer_0382,Mumbai,Maharashtra,2023-02-17,New,Organic
+C0383,Customer_0383,Nagpur,Maharashtra,2023-07-24,Regular,Paid Search
+C0384,Customer_0384,Mumbai,Maharashtra,2024-05-04,New,Organic
+C0385,Customer_0385,Hyderabad,Telangana,2025-02-17,New,Paid Search
+C0386,Customer_0386,Chennai,Tamil Nadu,2025-05-24,Regular,Social Media
+C0387,Customer_0387,Chennai,Tamil Nadu,2025-02-03,Regular,Email
+C0388,Customer_0388,Delhi,Delhi,2024-06-11,Regular,Social Media
+C0389,Customer_0389,Bengaluru,Karnataka,2024-08-21,New,Paid Search
+C0390,Customer_0390,Pune,Maharashtra,2023-02-03,New,Paid Search
+C0391,Customer_0391,Ahmedabad,Gujarat,2023-09-16,Regular,Organic
+C0392,Customer_0392,Nagpur,Maharashtra,2025-09-26,Regular,Referral
+C0393,Customer_0393,Mysuru,Karnataka,2025-01-13,At Risk,Paid Search
+C0394,Customer_0394,Delhi,Delhi,2023-02-26,At Risk,Social Media
+C0395,Customer_0395,Ahmedabad,Gujarat,2023-02-17,Premium,Paid Search
+C0396,Customer_0396,Bengaluru,Karnataka,2023-01-31,Regular,Paid Search
+C0397,Customer_0397,Chennai,Tamil Nadu,2024-03-19,Regular,Paid Search
+C0398,Customer_0398,Mysuru,Karnataka,2023-02-01,Regular,Paid Search
+C0399,Customer_0399,Delhi,Delhi,2023-10-12,Premium,Social Media
+C0400,Customer_0400,Ahmedabad,Gujarat,2024-12-17,At Risk,Referral
+C0401,Customer_0401,Bengaluru,Karnataka,2025-09-30,Regular,Email
+C0402,Customer_0402,Mysuru,Karnataka,2023-05-16,Premium,Organic
+C0403,Customer_0403,Delhi,Delhi,2024-03-09,New,Organic
+C0404,Customer_0404,Pune,Maharashtra,2023-01-01,Premium,Organic
+C0405,Customer_0405,Chennai,Tamil Nadu,2023-12-21,Premium,Organic
+C0406,Customer_0406,Chennai,Tamil Nadu,2025-05-18,Regular,Social Media
+C0407,Customer_0407,Kochi,Kerala,2025-06-04,New,Organic
+C0408,Customer_0408,Nagpur,Maharashtra,2023-01-05,Regular,Organic
+C0409,Customer_0409,Pune,Maharashtra,2023-03-19,At Risk,Social Media
+C0410,Customer_0410,Ahmedabad,Gujarat,2025-04-18,Regular,Paid Search
+C0411,Customer_0411,Mumbai,Maharashtra,2023-03-10,Premium,Paid Search
+C0412,Customer_0412,Delhi,Delhi,2023-06-21,New,Referral
+C0413,Customer_0413,Kochi,Kerala,2024-11-11,At Risk,Organic
+C0414,Customer_0414,Hyderabad,Telangana,2023-08-07,At Risk,Email
+C0415,Customer_0415,Delhi,Delhi,2024-04-20,Regular,Social Media
+C0416,Customer_0416,Bengaluru,Karnataka,2024-11-12,At Risk,Paid Search
+C0417,Customer_0417,Chennai,Tamil Nadu,2023-05-10,Regular,Referral
+C0418,Customer_0418,Hyderabad,Telangana,2023-12-21,Premium,Organic
+C0419,Customer_0419,Mumbai,Maharashtra,2023-12-14,At Risk,Referral
+C0420,Customer_0420,Mysuru,Karnataka,2024-11-18,Regular,Referral
